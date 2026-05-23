@@ -1,0 +1,13 @@
+{
+  "first_name": "Ayxan",
+  "last_name": "Muxtar",
+  "team": "ayxan-muxtar",
+  "model": {
+    "framework": "yolo26",
+    "variant": "yolo26s",
+    "imgsz": 640,
+    "epochs_total": 115,
+    "tricks": ["two_stage_finetune", "stronger_augmentation", "cos_lr", "weight_decay", "hard_negatives_coco128"]
+  },
+  "notes": "Two-stage transfer learning + moderate mixup/copy_paste + cosine LR decay. Hard negatives from COCO128 to reduce false positives."
+}

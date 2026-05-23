@@ -1,0 +1,6 @@
+path: C:\Users\user\Downloads\cat-detection\DATA_CLEAN
+nc: 1
+names:
+- class0
+train: _splits\train\images
+val: _splits\val\images
