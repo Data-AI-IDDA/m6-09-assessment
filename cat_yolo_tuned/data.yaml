@@ -1,0 +1,6 @@
+path: C:\Users\user\m6-assessment\cat-detection\DATA_CLEAN
+train: C:\Users\user\m6-assessment\cat-detection\DATA_CLEAN\_splits\train\images
+val: C:\Users\user\m6-assessment\cat-detection\DATA_CLEAN\_splits\val\images
+nc: 1
+names:
+- cat

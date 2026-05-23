@@ -1,0 +1,4 @@
+# best.onnx is not committed (too large).
+# It is baked into the Docker image during `docker build`.
+# To rebuild: export best.onnx from the training notebook (Section 7)
+# and place it here before running `docker build`.
