@@ -1,3 +1,20 @@
+# m6-09 — YOLO26 Cat Detector Deployment
+
+This repository contains my final Unit 6 assessment work. The project focuses on improving a YOLO26-based cat detector, exporting the selected model to ONNX, and packaging the final inference pipeline inside a Docker container.
+
+The notebook `m6-09-assessment.ipynb` includes the model improvement experiments, comparison results, final model selection, and ONNX validation.
+
+The `container/` directory contains the deployable inference source code, including the CLI, ONNX detector logic, Dockerfile, student metadata, and exported model.
+
+## Image for leaderboard
+
+docker pull kamalmusayev/cat-detector:final
+
+Image: kamalmusayev/cat-detector:final  
+Student: Kamal Musayev
+
+---
+
 ![logo_ironhack_blue 7](https://user-images.githubusercontent.com/23629340/40541063-a07a0a8a-601a-11e8-91b5-2f13e4e6b441.png)
 
 # Final Assessment | Cat Detection v2 — Improve, Export to ONNX, Containerise & Compete
@@ -333,9 +350,9 @@ A pull request on your fork containing:
 
   ```text
   ## Image for leaderboard
-  docker pull alicegarcia/cat-detector:final
-  Image: alicegarcia/cat-detector:final
-  Student: Alice Garcia
+  docker pull kamalmusayev/cat-detector:final
+  Image: kamalmusayev/cat-detector:final
+  Student: Kamal Musayev
   ```
 
 ### Definition of done (checklist)
