@@ -1,0 +1,13 @@
+{
+  "first_name": "Narmin",
+  "last_name": "Dirayeva",
+  "team": "narmin-dirayeva",
+  "model": {
+    "framework": "yolo26",
+    "variant": "yolo26n",
+    "imgsz": 640,
+    "epochs_total": 30,
+    "tricks": []
+  },
+  "notes": "baseline model from Week 1, no additional improvements applied"
+}
