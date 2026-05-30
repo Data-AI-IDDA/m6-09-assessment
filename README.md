@@ -1,3 +1,10 @@
+
+## Image for leaderboard
+docker pull nurana20/cat-detector:final
+
+Image: nurana20/cat-detector:final
+Student: Nurana Aliyarli
+
 ![logo_ironhack_blue 7](https://user-images.githubusercontent.com/23629340/40541063-a07a0a8a-601a-11e8-91b5-2f13e4e6b441.png)
 
 # Final Assessment | Cat Detection v2 — Improve, Export to ONNX, Containerise & Compete
@@ -364,16 +371,3 @@ Paste the link to your Pull Request in the Student Portal.
 | Code quality & communication | 10% | Readable code, useful comments where intent is non-obvious, sensible repo layout |
 | Leaderboard performance | 10% | Bonus weight for relative mAP@0.5 ranking on the unseen instructor holdout |
 
-> If your container does not run, or the CSV does not parse, the leaderboard run is skipped — but the rest of the rubric still applies. Compliance > performance.
-
-## What Happens on Friday's Class Activity
-
-During the class activity period the instructor will:
-
-1. Pull every student's image from the registry.
-2. Run `docker run --rm <image> info` to populate the leaderboard with `first_name + last_name`.
-3. Run `docker run --rm -v /unseen/holdout:/data/input:ro -v /tmp/<student>/out:/data/output <image> predict` for each image.
-4. Score the resulting `predictions.csv` against the held-out ground truth using **mAP@0.5** as the primary metric, with mean inference time per image as the tiebreaker.
-5. Publish a live leaderboard table.
-
-The activity is collaborative — bring questions, watch how others approached the problem, and look for design choices that translate to your future production work.
