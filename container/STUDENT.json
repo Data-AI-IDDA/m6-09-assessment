@@ -1,0 +1,16 @@
+{
+    "first_name": "Orkhan",
+    "last_name": "Nuriyev",
+    "team": "orkhan-nuriyev",
+    "model": {
+        "framework": "yolo26",
+        "variant": "yolo26n",
+        "imgsz": 640,
+        "epochs_total": 30,
+        "tricks": [
+            "mosaic",
+            "cos_lr"
+        ]
+    },
+    "notes": "YOLO26 model optimized for CPU inference."
+}

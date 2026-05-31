@@ -2,6 +2,15 @@
 
 # Final Assessment | Cat Detection v2 — Improve, Export to ONNX, Containerise & Compete
 
+> [!IMPORTANT]
+> ### 🏆 Leaderboard Submission Info
+> - **Student:** Orkhan Nuriyev
+> - **Docker Image:** `orkhannuriyev/cat-detector:final`
+>
+> ```bash
+> docker pull orkhannuriyev/cat-detector:final
+> ```
+
 ## Overview
 
 This is the **final assessment** of Unit 6, and it has three parts that fit together:
