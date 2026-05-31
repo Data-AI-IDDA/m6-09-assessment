@@ -1,0 +1,17 @@
+cat > .gitignore <<'EOF'
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+data/
+runs/
+wandb/
+*.pt
+*.onnx
+*.zip
+*.tar.gz
+
+.DS_Store
+.vscode/
+EOF
