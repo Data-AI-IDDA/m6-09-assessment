@@ -1,0 +1,14 @@
+{
+  "first_name": "Isgandar",
+  "last_name": "Panahov",
+  "team": "alexiiiii",
+  "model": {
+    "framework": "yolo26",
+    "variant": "yolo26m",
+    "imgsz": 640,
+    "epochs_total": 50,
+    "tricks": ["mixup", "mosaic", "cos_lr"]
+  },
+  "notes": "Improved YOLO26m model with augmentation and cosine LR schedule."
+}
+
