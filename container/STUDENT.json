@@ -1,0 +1,13 @@
+{
+  "first_name": "Roya",
+  "last_name": "Nasirova",
+  "team": "roya-nasirova",
+  "model": {
+    "framework": "yolo26",
+    "variant": "yolo26s",
+    "imgsz": 640,
+    "epochs_total": 35,
+    "tricks": ["mosaic", "scale", "early_stopping"]
+  },
+  "notes": "Highly robust architecture validated against extreme edge cases."
+}

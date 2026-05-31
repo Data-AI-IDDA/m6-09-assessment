@@ -377,3 +377,8 @@ During the class activity period the instructor will:
 5. Publish a live leaderboard table.
 
 The activity is collaborative — bring questions, watch how others approached the problem, and look for design choices that translate to your future production work.
+
+## Image for leaderboard
+docker pull royanasirova/final-cat-detector:latest
+Image: royanasirova/final-cat-detector:latest
+Student: Roya Nasirova
