@@ -1,0 +1,3 @@
+data/input/*
+data/output/*
+.ipynb_checkpoints/
