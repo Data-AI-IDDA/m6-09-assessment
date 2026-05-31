@@ -379,9 +379,9 @@ During the class activity period the instructor will:
 The activity is collaborative — bring questions, watch how others approached the problem, and look for design choices that translate to your future production work.
 
 ## Image for leaderboard
-docker pull alexiiiii/cat-detector:final
-Image: alexiiiii/cat-detector:final
-Student: Isgandar Panahov
+- docker pull alexiiiii/cat-detector:final
+- Image: alexiiiii/cat-detector:final
+- Student: Isgandar Panahov
 
 
 ## Drive link for runs
