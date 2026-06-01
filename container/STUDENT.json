@@ -1,0 +1,13 @@
+{
+  "first_name": "Revan",
+  "last_name": "Khanbabayev",
+  "team": "revan-khanbabayev",
+  "model": {
+    "framework": "yolo26",
+    "variant": "yolo26s",
+    "imgsz": 640,
+    "epochs_total": 60,
+    "tricks": ["mosaic", "copy_paste", "cos_lr"]
+  },
+  "notes": "yolo26s trained 60 epochs with mosaic and copy_paste augmentation"
+}
